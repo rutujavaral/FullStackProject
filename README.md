@@ -1,2 +1,2 @@
-# FullStackProject
+student information portal # FullStackProject
 FullStackProject
